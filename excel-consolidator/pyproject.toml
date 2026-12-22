@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "excel-consolidator-demo"
+version = "1.0.0"
+description = "Consolidación auditable de reportes Excel por área / Auditable departmental Excel consolidation"
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1,<4"]
+readme = "README.md"
+
+[project.scripts]
+excel-consolidate = "excel_consolidator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["excel_consolidator*"]
