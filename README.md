@@ -25,3 +25,7 @@ Demostración de una interfaz de gestión de pedidos, indicadores operativos y s
 4. Revisar con el cliente y definir despliegue, permisos, mantenimiento, seguridad y privacidad según las necesidades reales.
 
 **Tecnologías:** Python, Excel, HTML, CSS y JavaScript. Los proyectos se desarrollan con asistencia de IA; cualquier entrega para un encargo real requiere revisión y validación humana. Ningún precio ni contrato se encuentra aprobado de manera implícita por este portafolio.
+
+## Propuestas para proyectos de código abierto
+
+[20 propuestas técnicas de referencia](propuestas/20-propuestas-github.md), con alcance, criterios de aceptación, referencia pública y estado. Son borradores no enviados, sujetos a disponibilidad y autorización de los mantenedores; no representan contratos ni premios confirmados.
