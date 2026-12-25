@@ -20,6 +20,12 @@ Los cuatro archivos suministrados contienen ocho registros ficticios de Compras,
 
 La pestaña Summary muestra una línea por archivo y el total de registros, calculado durante la ejecución; no suma los importes ni elimina registros repetidos.
 
+### Vista del resultado (sin instalar Python)
+
+![Vista ilustrativa antes/después: fechas, importes, colores y procedencia de ocho registros ficticios](examples/antes-despues.svg)
+
+La imagen muestra los valores y colores básicos extraídos de los XLSX de ejemplo; es una representación ilustrativa, no una captura de Excel. [Descarga el libro consolidado](examples/output/consolidated.xlsx) para revisarlo directamente.
+
 ## Uso local
 
 Requisitos: Python 3.10+, openpyxl 3.1 y un sistema de archivos local compatible con enlaces duros (Linux/macOS típicamente; NTFS en Windows).
